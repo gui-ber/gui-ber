@@ -20,8 +20,6 @@ Bacharel em Sistemas de Informação, atuando há mais de 2 anos como SRE na [Au
 ## 🗃 Portfólio
 [Full-stack | MTA Roleplay Server (Lua)](https://github.com/gui-ber/roleplay_mta)
 
-[Back-end | Figma to MTA (Javascript)](https://github.com/gui-ber/figma_to_mta)
-
 ## 📱 Redes
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gui-ber)
